@@ -1,0 +1,1 @@
+import{d6 as e,ew as r}from"./index-CDcJsZ7G.js";const c=({value:o,onChange:l,"aria-label":n})=>e.jsx("select",{value:o,onChange:l,"aria-label":n,children:r.map((a=>e.jsxs("option",{value:a.code,children:[a.code," +",a.callCode]},a.code)))});export{c as r};
